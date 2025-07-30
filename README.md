@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Bashirul Alam 👋
 
-<!--
-**Bashirulalam/Bashirulalam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MSc Data Science student  
+🛠️ Passionate about extracting insights from data  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧰 Skills & Tools
+
+- R, Python, Power BI  
+- SPSS, Stata  
+- Basic knowledge of SQL and MongoDB
+
+---
+
+## 📚 Currently Exploring
+
+- AWS for cloud-based analytics  
+- Web analytics tools  
+- Sports data management
+
+---
+
+## 🙋‍♂️ About Me
+
+- Fun-loving and curious by nature  
+- Huge fan of **Game of Thrones** 🐉  
+- Passionate about metal music 🎸  
+- Indoors > Outdoors 😄
+
+---
+
+## 📫 Connect with Me
+
+[LinkedIn](https://www.linkedin.com/in/bashirul-alam/) • [GitHub](https://github.com/Bashirulalam)
