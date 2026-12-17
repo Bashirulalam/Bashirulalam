@@ -1,35 +1,31 @@
 # Hi, I'm Bashirul Alam 👋
 
-🎓 MSc Data Science student  
-🛠️ Passionate about extracting insights from data  
+Data Science M.Sc. student at TU Dortmund · Machine learning & statistics · Looking for a **Werkstudent role in Data Science / Analytics** (Dortmund/NRW)
 
 ---
 
-## 🧰 Skills & Tools
+## 🔬 Featured work
 
-- R, Python, Power BI  
-- SPSS, Stata  
-- Basic knowledge of SQL and MongoDB
-
----
-
-## 📚 Currently Exploring
-
-- AWS for cloud-based analytics  
-- Web analytics tools  
-- Sports data management
+- **[Euro Football Analytics](https://github.com/Bashirulalam/Prediction-of-soccer-match-outcome)**: predicting goals and match outcomes (Euro 2008–2024) with Poisson regression and conditional inference forests in R. Erasmus+ BIP Advanced Sports Analytics
+- **[Fraud Detection in Supply Chains](https://github.com/Bashirulalam/FraudDetection-SupplyChain)**: deep learning with PCA, SMOTE and Bayesian optimization, 94.71% fraud detection rate and 99.42% accuracy. Published in IJISA (2025)
+- **[Rainfall Prediction in Canberra](https://github.com/Bashirulalam/Weather-prediction-in-canberra)**: machine learning models in R
+- **[Image Classification](https://github.com/Bashirulalam/Image-classification-using-machine-learning)**: machine learning in Python (Jupyter)
 
 ---
 
-## 🙋‍♂️ About Me
+## 🧰 Tools
 
-- Fun-loving and curious by nature  
-- Huge fan of **Game of Thrones** 🐉  
-- Passionate about metal music 🎸  
-- Indoors > Outdoors 😄
+Python (pandas, scikit-learn, Matplotlib) · R · SQL · Power BI · SPSS · Stata · AWS · SAP Analytics Cloud
 
 ---
 
-## 📫 Connect with Me
+## 📄 Publications
 
-[LinkedIn](https://www.linkedin.com/in/bashirul-alam/) • [GitHub](https://github.com/Bashirulalam)
+- *Unveiling Hidden Patterns: A Deep Learning Framework Utilizing PCA for Fraudulent Scheme Detection in Supply Chain Analytics*, International Journal of Intelligent Systems and Applications (IJISA), 2025
+- *Comparative Study on Caesarian and Normal Delivery Childbirth in Bangladesh*, Open Journal of Statistics, 2021
+
+---
+
+## 📫 Contact
+
+[LinkedIn](https://www.linkedin.com/in/bashirul-alam)
