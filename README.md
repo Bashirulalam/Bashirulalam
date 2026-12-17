@@ -6,6 +6,7 @@ Data Science M.Sc. student at TU Dortmund · Machine learning & statistics · Lo
 
 ## 🔬 Featured work
 
+- **[Supermarket Staffing Planner](https://github.com/Bashirulalam/supermarket-staffing-planner)**: SQL + Power BI project that turns 1,000 sales into an hour-by-hour staffing plan; finds a 19:00 rush at one branch (workload index 154) that a standard sales dashboard misses
 - **[Euro Football Analytics](https://github.com/Bashirulalam/Prediction-of-soccer-match-outcome)**: predicting goals and match outcomes (Euro 2008–2024) with Poisson regression and conditional inference forests in R. Erasmus+ BIP Advanced Sports Analytics
 - **[Fraud Detection in Supply Chains](https://github.com/Bashirulalam/FraudDetection-SupplyChain)**: deep learning with PCA, SMOTE and Bayesian optimization, 94.71% fraud detection rate and 99.42% accuracy. Published in IJISA (2025)
 - **[Rainfall Prediction in Canberra](https://github.com/Bashirulalam/Weather-prediction-in-canberra)**: machine learning models in R
